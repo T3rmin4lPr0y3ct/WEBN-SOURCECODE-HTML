@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITIO EN MANTENIMIENTO | T3RMIN4L</title>
+    <style>
+        :root {
+            --primary-color: #00ff00; /* Verde terminal */
+            --bg-color: #0a0a0a;
+            --font-main: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            font-family: var(--font-main);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+        }
+
+        .container {
+            border: 1px solid var(--primary-color);
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.1);
+            max-width: 80%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+
+        .code {
+            color: #ffffff;
+            background: #1a1a1a;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 20px;
+            background-color: var(--primary-color);
+            animation: blink 1s infinite;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+        @keyframes blink {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        .status {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>[ ACCESO RESTRINGIDO ]</h1>
+        <p>> STATUS: <span class="code">MAINTENANCE_MODE</span></p>
+        <p>El sitio está siendo actualizado para mejorar la seguridad.<span class="cursor"></span></p>
+        
+        <div class="status">
+            <p>Admin: administrator@terminalnetwork.org</p>
+            <p>Vuelve pronto... estamos compilando cambios.</p>
+        </div>
+    </div>
+
+</body>
+</html>
